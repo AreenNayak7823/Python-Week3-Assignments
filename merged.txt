@@ -1,0 +1,7 @@
+Python is a powerful programming language.
+It is widely used for data science, web development, and automation.
+File handling allows us to read and write data easily.
+This is Week 3 practice for learning Python basics.
+
+Pandas and Matplotlib are powerful libraries.
+JSON helps store structured data.
